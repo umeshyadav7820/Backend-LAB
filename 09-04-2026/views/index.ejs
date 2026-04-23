@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+</head>
+<body>
+    <h1>list of all products</h1>
+    <article>
+        <% p.map((data)=>{ %>
+            <section>
+                <img src="<%= data.img %>" alt="" height="200px" width="200px">
+                <br>
+                <h2>Name:<%= data.name%></h2>
+                <h6>Prices: <%= data.price %></h6>
+                <p><%= data.description %></p>
+                <br>
+                <div style="display: flex; gap: 2px;">
+                    <button><a href="/products/<%=data._id%>">Show</a></button>
+                    <button><a href="/products/<%=data._id%>/edit">Edit</a></button>
+
+                    <form action="/products/<%= data._id %>?_method=DELETE" method="post">
+                        <button type="submit">Delete</button>
+                    </form>
+                </div>
+                
+                
+            </section>
+            
+        <% }) %>
+        
+
+    </article>
+</body>
+</html>

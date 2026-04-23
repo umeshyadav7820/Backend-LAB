@@ -1,0 +1,7 @@
+Topics : 
+REST API (Express , BodyParser , method-override , ejs , bcrypt , mongoosh etc);
+middleware;
+jwt(stateless authentication )
+passport , localpassport (statefull , authentication);
+cookie //client side data store  and session // server side data store 
+mongodb query like $set , $It , $ gt , $ gte , 
